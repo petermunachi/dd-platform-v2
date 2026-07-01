@@ -1,0 +1,12 @@
+node_modules/
+cache/
+artifacts/
+typechain-types/
+generated/
+build/
+.env
+.env.*
+!.env.template
+
+coverage.json
+coverage/

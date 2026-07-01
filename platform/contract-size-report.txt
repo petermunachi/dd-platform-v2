@@ -1,0 +1,4 @@
+DoubleDiceProtocol:   21592 bytes
+ClassicDoubleDiceApp: 14586 bytes
+RandomDoubleDiceApp:   5207 bytes
+Limit:                24576 bytes
